@@ -1,6 +1,6 @@
 # GitLab MCP
 
-Setup guide for connecting your agent to `gitlab.eman.cz` with safe defaults.
+Setup guide for connecting your agent to `gitlab` with safe defaults.
 
 ## Supports
 
@@ -16,10 +16,6 @@ Setup guide for connecting your agent to `gitlab.eman.cz` with safe defaults.
 - Node.js 18+
 - `npx`
 - GitLab PAT with `api` scope
-
-Create a PAT here:
-
-[gitlab.eman.cz personal access tokens](https://gitlab.eman.cz/-/user_settings/personal_access_tokens)
 
 ## Common Env
 
