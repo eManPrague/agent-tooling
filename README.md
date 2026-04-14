@@ -14,6 +14,9 @@ Shared MCP setup guides and reusable agent skills for internal team use.
 ## Available Skills
 
 - `skills/mr-resolve/README.md` - interactive helper for GitLab MR review threads
+- `skills/ticket-analysis/README.md` - analyze tickets from Jira, GitLab, or GitHub and map them to the codebase
+- `skills/ticket-implementation/README.md` - implement tickets from Jira, GitLab, or GitHub with a lightweight analysis first
+- `skills/pr-ready/README.md` - review, verify, branch, commit, and optionally push current work when explicitly requested
 
 ## Recommended Flow
 
