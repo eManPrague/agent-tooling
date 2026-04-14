@@ -10,6 +10,7 @@ Shared MCP setup guides and reusable agent skills for internal team use.
 ## Available MCP Guides
 
 - `mcps/gitlab/README.md` - GitLab MCP setup for supported agents
+- `mcps/jira/README.md` - Atlassian Rovo MCP setup for Jira support in supported agents
 
 ## Available Skills
 
@@ -21,5 +22,6 @@ Shared MCP setup guides and reusable agent skills for internal team use.
 ## Recommended Flow
 
 1. Set up GitLab MCP first using `mcps/gitlab/README.md`
-2. Install the skill from `skills/mr-resolve/`
-3. Use the skill on merge requests with unresolved review feedback
+2. Set up Jira MCP using `mcps/jira/README.md` if you want Jira-backed ticket workflows
+3. Install the skill from `skills/mr-resolve/`
+4. Use the skill on merge requests with unresolved review feedback
